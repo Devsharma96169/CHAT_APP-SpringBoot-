@@ -1,0 +1,16 @@
+package com.example.live_chat.model;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ChatMessage {
+
+    private String sender;
+    private String content;
+    private String timestamp;
+    private String type;
+}
